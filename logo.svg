@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256" role="img" aria-label="Hakata">
+  <defs>
+    <linearGradient id="amber" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="256">
+      <stop offset="0" stop-color="#FFD93B"/>
+      <stop offset="1" stop-color="#EDAF0C"/>
+    </linearGradient>
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#7A4A00" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- full-bleed background: GitHub rounds the avatar corners itself -->
+  <rect width="256" height="256" fill="url(#amber)"/>
+
+  <!-- the mark from the app icon, centred on the canvas and scaled up by 5% -->
+  <g transform="translate(128 128) scale(1.05) translate(-129 -129)">
+    <!-- source pane -->
+    <rect x="40" y="44" width="116" height="96" rx="20" fill="#18181B"/>
+    <rect x="62" y="70" width="72" height="18" rx="9" fill="#F5C518"/>
+    <rect x="62" y="96" width="48" height="18" rx="9" fill="#F5C518"/>
+
+    <!-- target pane: the amber ring masks the source pane behind it -->
+    <g filter="url(#lift)">
+      <rect x="88" y="104" width="140" height="120" rx="26" fill="#F3BE1D"/>
+      <rect x="102" y="118" width="116" height="96" rx="20" fill="#FFFCF2"/>
+      <rect x="124" y="144" width="72" height="18" rx="9" fill="#18181B"/>
+      <rect x="124" y="170" width="48" height="18" rx="9" fill="#18181B"/>
+    </g>
+  </g>
+</svg>
