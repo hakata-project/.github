@@ -1,7 +1,11 @@
 <div align="center">
 
 <a href="https://github.com/hakata-project/hakata">
-  <img src="https://raw.githubusercontent.com/hakata-project/.github/HEAD/profile/banner.svg" alt="Hakata: open-source translation with the AI provider you choose" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hakata-project/hakata/HEAD/docs/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hakata-project/hakata/HEAD/docs/banner-light.svg" />
+    <img src="https://raw.githubusercontent.com/hakata-project/hakata/HEAD/docs/banner-dark.svg" alt="Hakata: desktop text translator for your own OpenAI-compatible API" width="100%" />
+  </picture>
 </a>
 
 <br />
